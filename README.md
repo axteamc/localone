@@ -5,9 +5,6 @@
 ### 🌐 배포 서비스 바로가기
 
 - **웹 서비스:** https://localone-web-514256967550.asia-northeast3.run.app/
-- **모바일 접속 QR 코드:**
-
-<img src="./2lxLf.png" alt="동네한권 배포 URL QR 코드" width="180" />
 
 ---
 
